@@ -1,0 +1,84 @@
+{
+    "id": "4dc2b7d6-f4a8-4ec8-89d8-5b50ede4a1ad",
+    "task_name": "log-report",
+    "trial_name": "log-report__ggXeKej",
+    "trial_uri": "file:///home/suleiman/Documents/Handshake/assessment/fix-task-broken/jobs/2026-07-07__07-26-25/log-report__ggXeKej",
+    "task_id": {
+        "path": "log-report"
+    },
+    "source": null,
+    "task_checksum": "4d479bb7cb217cafec8219831797d3f1d625deaf13896bd08035ff0e117c4736",
+    "config": {
+        "task": {
+            "path": "log-report",
+            "git_url": null,
+            "git_commit_id": null,
+            "overwrite": false,
+            "download_dir": null,
+            "source": null
+        },
+        "trial_name": "log-report__ggXeKej",
+        "trials_dir": "jobs/2026-07-07__07-26-25",
+        "timeout_multiplier": 1.0,
+        "agent": {
+            "name": "nop",
+            "import_path": null,
+            "model_name": null,
+            "override_timeout_sec": null,
+            "max_timeout_sec": null,
+            "kwargs": {}
+        },
+        "environment": {
+            "type": "docker",
+            "force_build": false,
+            "delete": true,
+            "override_cpus": null,
+            "override_memory_mb": null,
+            "override_storage_mb": null,
+            "kwargs": {}
+        },
+        "verifier": {
+            "override_timeout_sec": null,
+            "max_timeout_sec": null,
+            "disable": false
+        },
+        "job_id": "15bb32f0-33f9-47b6-b7ab-20158f92628c"
+    },
+    "agent_info": {
+        "name": "nop",
+        "version": "1.0.0",
+        "model_info": null
+    },
+    "agent_result": {
+        "n_input_tokens": null,
+        "n_cache_tokens": null,
+        "n_output_tokens": null,
+        "cost_usd": null,
+        "rollout_details": null,
+        "metadata": null
+    },
+    "verifier_result": {
+        "rewards": {
+            "reward": 0.0
+        }
+    },
+    "exception_info": null,
+    "started_at": "2026-07-07T07:26:25.525096",
+    "finished_at": "2026-07-07T07:26:42.217869",
+    "environment_setup": {
+        "started_at": "2026-07-07T07:26:25.525795",
+        "finished_at": "2026-07-07T07:26:31.062896"
+    },
+    "agent_setup": {
+        "started_at": "2026-07-07T07:26:31.062943",
+        "finished_at": "2026-07-07T07:26:31.062996"
+    },
+    "agent_execution": {
+        "started_at": "2026-07-07T07:26:31.063016",
+        "finished_at": "2026-07-07T07:26:31.063057"
+    },
+    "verifier": {
+        "started_at": "2026-07-07T07:26:31.063134",
+        "finished_at": "2026-07-07T07:26:31.804359"
+    }
+}

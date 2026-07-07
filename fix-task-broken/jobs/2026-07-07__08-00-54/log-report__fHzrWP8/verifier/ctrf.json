@@ -1,0 +1,59 @@
+{
+    "results": {
+        "tool": {
+            "name": "pytest",
+            "version": "8.4.1"
+        },
+        "summary": {
+            "tests": 4,
+            "passed": 3,
+            "failed": 1,
+            "skipped": 0,
+            "pending": 0,
+            "other": 0,
+            "start": 1783407663.2696974,
+            "stop": 1783407663.3236213
+        },
+        "tests": [
+            {
+                "name": "test_outputs.py::test_report_is_valid_json_object",
+                "status": "passed",
+                "duration": 0.0010042090434581041,
+                "start": 1783407663.3031454,
+                "stop": 1783407663.3044615,
+                "retries": 0,
+                "file_path": "test_outputs.py"
+            },
+            {
+                "name": "test_outputs.py::test_total_requests",
+                "status": "failed",
+                "raw_status": "call_failed",
+                "duration": 0.0009683099924586713,
+                "start": 1783407663.3047423,
+                "stop": 1783407663.3207753,
+                "retries": 0,
+                "file_path": "test_outputs.py",
+                "trace": "def test_total_requests():\n        \"\"\"Success criterion 2: total_requests equals the number of non-blank\n        lines in the log.\"\"\"\n>       assert load_report().get(\"total_requests\") == expected()[\"total_requests\"]\nE       AssertionError: assert 5 == 6\nE        +  where 5 = <built-in method get of dict object at 0x752dcf1b9240>('total_requests')\nE        +    where <built-in method get of dict object at 0x752dcf1b9240> = {'top_path': '/index.html', 'total_requests': 5, 'unique_ips': 3}.get\nE        +      where {'top_path': '/index.html', 'total_requests': 5, 'unique_ips': 3} = load_report()\n\n/tests/test_outputs.py:56: AssertionError",
+                "message": "The test failed in the call phase due to an assertion error"
+            },
+            {
+                "name": "test_outputs.py::test_unique_ips",
+                "status": "passed",
+                "duration": 0.0006627789698541164,
+                "start": 1783407663.3210633,
+                "stop": 1783407663.3219006,
+                "retries": 0,
+                "file_path": "test_outputs.py"
+            },
+            {
+                "name": "test_outputs.py::test_top_path",
+                "status": "passed",
+                "duration": 0.0007962920353747904,
+                "start": 1783407663.3222275,
+                "stop": 1783407663.3232808,
+                "retries": 0,
+                "file_path": "test_outputs.py"
+            }
+        ]
+    }
+}

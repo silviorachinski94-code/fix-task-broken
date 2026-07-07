@@ -1,0 +1,28 @@
+============================= test session starts ==============================
+platform linux -- Python 3.13.12, pytest-8.4.1, pluggy-1.6.0
+rootdir: /tests
+plugins: json-ctrf-0.3.5
+collected 4 items
+
+../tests/test_outputs.py .F..                                            [100%]
+
+=================================== FAILURES ===================================
+_____________________________ test_total_requests ______________________________
+
+    def test_total_requests():
+        """Success criterion 2: total_requests equals the number of non-blank
+        lines in the log."""
+>       assert load_report().get("total_requests") == expected()["total_requests"]
+E       AssertionError: assert 5 == 6
+E        +  where 5 = <built-in method get of dict object at 0x752dcf1b9240>('total_requests')
+E        +    where <built-in method get of dict object at 0x752dcf1b9240> = {'top_path': '/index.html', 'total_requests': 5, 'unique_ips': 3}.get
+E        +      where {'top_path': '/index.html', 'total_requests': 5, 'unique_ips': 3} = load_report()
+
+/tests/test_outputs.py:56: AssertionError
+==================================== PASSES ====================================
+=========================== short test summary info ============================
+PASSED ../tests/test_outputs.py::test_report_is_valid_json_object
+PASSED ../tests/test_outputs.py::test_unique_ips
+PASSED ../tests/test_outputs.py::test_top_path
+FAILED ../tests/test_outputs.py::test_total_requests - AssertionError: assert...
+========================= 1 failed, 3 passed in 0.05s ==========================

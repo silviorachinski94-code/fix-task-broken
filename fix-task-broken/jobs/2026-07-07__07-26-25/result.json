@@ -1,0 +1,29 @@
+{
+    "id": "15bb32f0-33f9-47b6-b7ab-20158f92628c",
+    "started_at": "2026-07-07T07:26:25.523086",
+    "finished_at": "2026-07-07T07:26:42.220983",
+    "n_total_trials": 1,
+    "stats": {
+        "n_trials": 1,
+        "n_errors": 0,
+        "evals": {
+            "nop__adhoc": {
+                "n_trials": 1,
+                "n_errors": 0,
+                "metrics": [
+                    {
+                        "mean": 0.0
+                    }
+                ],
+                "reward_stats": {
+                    "reward": {
+                        "0.0": [
+                            "log-report__ggXeKej"
+                        ]
+                    }
+                },
+                "exception_stats": {}
+            }
+        }
+    }
+}

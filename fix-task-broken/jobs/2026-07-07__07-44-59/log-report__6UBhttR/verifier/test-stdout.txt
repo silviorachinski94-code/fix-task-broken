@@ -1,0 +1,93 @@
+============================= test session starts ==============================
+platform linux -- Python 3.13.12, pytest-8.4.1, pluggy-1.6.0
+rootdir: /tests
+plugins: json-ctrf-0.3.5
+collected 4 items
+
+../tests/test_outputs.py FFFF                                            [100%]
+
+=================================== FAILURES ===================================
+_______________________ test_report_is_valid_json_object _______________________
+
+    def test_report_is_valid_json_object():
+        """Success criterion 1: /app/report.json exists and contains a single
+        valid JSON object."""
+>       load_report()
+
+/tests/test_outputs.py:50: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+
+    def load_report():
+        """Parse /app/report.json and return it as a dict (helper, not a test)."""
+>       assert REPORT.exists(), "no /app/report.json found"
+E       AssertionError: no /app/report.json found
+E       assert False
+E        +  where False = exists()
+E        +    where exists = PosixPath('/app/report.json').exists
+
+/tests/test_outputs.py:40: AssertionError
+_____________________________ test_total_requests ______________________________
+
+    def test_total_requests():
+        """Success criterion 2: total_requests equals the number of non-blank
+        lines in the log."""
+>       assert load_report().get("total_requests") == expected()["total_requests"]
+               ^^^^^^^^^^^^^
+
+/tests/test_outputs.py:56: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+
+    def load_report():
+        """Parse /app/report.json and return it as a dict (helper, not a test)."""
+>       assert REPORT.exists(), "no /app/report.json found"
+E       AssertionError: no /app/report.json found
+E       assert False
+E        +  where False = exists()
+E        +    where exists = PosixPath('/app/report.json').exists
+
+/tests/test_outputs.py:40: AssertionError
+_______________________________ test_unique_ips ________________________________
+
+    def test_unique_ips():
+        """Success criterion 3: unique_ips equals the number of distinct client
+        IPs."""
+>       assert load_report().get("unique_ips") == expected()["unique_ips"]
+               ^^^^^^^^^^^^^
+
+/tests/test_outputs.py:62: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+
+    def load_report():
+        """Parse /app/report.json and return it as a dict (helper, not a test)."""
+>       assert REPORT.exists(), "no /app/report.json found"
+E       AssertionError: no /app/report.json found
+E       assert False
+E        +  where False = exists()
+E        +    where exists = PosixPath('/app/report.json').exists
+
+/tests/test_outputs.py:40: AssertionError
+________________________________ test_top_path _________________________________
+
+    def test_top_path():
+        """Success criterion 4: top_path is the most frequently requested path."""
+>       assert load_report().get("top_path") == expected()["top_path"]
+               ^^^^^^^^^^^^^
+
+/tests/test_outputs.py:67: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+
+    def load_report():
+        """Parse /app/report.json and return it as a dict (helper, not a test)."""
+>       assert REPORT.exists(), "no /app/report.json found"
+E       AssertionError: no /app/report.json found
+E       assert False
+E        +  where False = exists()
+E        +    where exists = PosixPath('/app/report.json').exists
+
+/tests/test_outputs.py:40: AssertionError
+=========================== short test summary info ============================
+FAILED ../tests/test_outputs.py::test_report_is_valid_json_object - Assertion...
+FAILED ../tests/test_outputs.py::test_total_requests - AssertionError: no /ap...
+FAILED ../tests/test_outputs.py::test_unique_ips - AssertionError: no /app/re...
+FAILED ../tests/test_outputs.py::test_top_path - AssertionError: no /app/repo...
+============================== 4 failed in 0.05s ===============================
